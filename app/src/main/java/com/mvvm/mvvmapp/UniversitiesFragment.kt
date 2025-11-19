@@ -21,7 +21,6 @@ import com.mvvm.mvvmapp.viewmodel.UniViewModel
 class UniversitiesFragment : Fragment() {
 
     lateinit var binding : FragmentUniversitiesBinding
-
     private lateinit var viewModel: UniViewModel
     lateinit var adapter: UniversityAdapter
 
