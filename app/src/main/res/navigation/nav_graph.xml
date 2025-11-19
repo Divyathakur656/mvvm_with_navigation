@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="utf-8"?>
+<navigation xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/nav_graph"
+    app:startDestination="@id/universitiesFragment">
+
+    <fragment
+        android:id="@+id/universitiesFragment"
+        android:name="com.mvvm.mvvmapp.UniversitiesFragment"
+        android:label="fragment_universities"
+        tools:layout="@layout/fragment_universities" >
+
+        <action
+            app:destination="@id/detailFragment"
+            android:id="@+id/action_UniList_to_detail" />
+
+        <argument
+            android:name="universityData"
+            app:argType="com.mvvm.mvvmapp.models.UniversityModel" />
+        </fragment>
+
+    <fragment
+        android:id="@+id/detailFragment"
+        android:name="com.mvvm.mvvmapp.DetailFragment"
+        android:label="fragment_detail"
+        tools:layout="@layout/fragment_detail" >
+
+        <argument
+            android:name="universityData"
+            app:argType="com.mvvm.mvvmapp.models.UniversityModel" />
+
+    </fragment>
+</navigation>
